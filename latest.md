@@ -1,13 +1,13 @@
 # Public job collection
 
-Generated: 2026-11-29T07:38:05.586107+00:00
+Generated: 2026-11-29T16:03:17.879824+00:00
 
 Public collection evidence, not a delivered digest. First collection does not mean a new job. Research unresolved evidence and use private delivery history to label new/reminders.
 
-Counts: {"qualified": 0, "raw": 1984, "rejected": 1963, "review": 21, "source_failures": 3, "unconfirmed_open": 18, "unknown_age": 12, "withheld_public_urls": 1, "zero_result_sources": 9}
+Counts: {"qualified": 0, "raw": 1987, "rejected": 1966, "review": 21, "source_failures": 3, "unconfirmed_open": 18, "unknown_age": 12, "withheld_public_urls": 1, "zero_result_sources": 8}
 
 Incomplete sources: direct_hacken, registry_careers, reviewed_public_roles
-Successful requests with no listings (not proof of no jobs): cryptojobs, cryptojobsdaily_telegram, direct_gains, linkedin_hiring_posts, remotive, twitter_bing, workable
+Successful requests with no listings (not proof of no jobs): cryptojobs, direct_gains, linkedin_hiring_posts, remotive, twitter_bing, workable
 Bounded sources: cryptojobslist_rss, web3career
 
 Public application URL warning: 1 non-rejected listings were withheld because their public application URL could not be safely preserved. Verify the exact requisitions before proposing them.
@@ -180,7 +180,7 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 - careers_discovery: returned, 24 listings, 0 failures, 2 requests; warnings: index_leads_require_primary_verification
 - cryptocurrencyjobs: returned, 47 listings, 0 failures, 1 requests
 - cryptojobs: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
-- cryptojobsdaily_telegram: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
+- cryptojobsdaily_telegram: returned, 3 listings, 0 failures, 1 requests
 - cryptojobslist: returned, 18 listings, 0 failures, 1 requests
 - cryptojobslist_rss: returned, 100 listings, 0 failures, 1 requests; warnings: bounded_public_rss_100, rss_original_posting_dates_unverified
 - cryptojobslist_telegram: returned, 13 listings, 0 failures, 1 requests
