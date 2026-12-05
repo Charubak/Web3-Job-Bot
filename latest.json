@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T15:42:52.717452+00:00",
+  "generated_at": "2026-12-05T07:40:42.552219+00:00",
   "collector_commit": "8f09bdc106aa27b2b3c76ef52734be65ee60461c",
-  "run_url": "https://github.com/Charubak/Web3-Job-Bot/actions/runs/47367715807",
+  "run_url": "https://github.com/Charubak/Web3-Job-Bot/actions/runs/47495159135",
   "collection_only": true,
   "career_registry": {
     "status": "available",
@@ -93,13 +93,13 @@
   },
   "notice": "Public collection evidence, not a delivered digest. First collection does not mean a new job. Research unresolved evidence and use private delivery history to label new/reminders.",
   "counts": {
-    "raw": 1527,
+    "raw": 1548,
     "qualified": 0,
-    "review": 25,
-    "rejected": 1502,
-    "unconfirmed_open": 23,
-    "unknown_age": 14,
-    "source_failures": 3,
+    "review": 20,
+    "rejected": 1528,
+    "unconfirmed_open": 18,
+    "unknown_age": 10,
+    "source_failures": 4,
     "zero_result_sources": 11,
     "withheld_public_urls": 0
   },
@@ -108,6 +108,7 @@
     "failed_or_partial_sources": [
       "direct_hacken",
       "greenhouse",
+      "hylo_verified",
       "reviewed_public_roles"
     ],
     "zero_result_sources": [
@@ -116,11 +117,11 @@
       "cryptojobslist",
       "direct_gains",
       "direct_hacken",
+      "hylo_verified",
       "linkedin_hiring_posts",
       "remotive",
       "reviewed_public_roles",
       "twitter_bing",
-      "web3marketingjobs_telegram",
       "workable"
     ],
     "successful_zero_result_sources": [
@@ -131,7 +132,6 @@
       "linkedin_hiring_posts",
       "remotive",
       "twitter_bing",
-      "web3marketingjobs_telegram",
       "workable"
     ],
     "bounded_sources": [
@@ -160,49 +160,49 @@
         {
           "url": "https://blockace.io",
           "status_code": 200,
-          "elapsed_seconds": 0.32
+          "elapsed_seconds": 0.5
         },
         {
           "url": "https://blockace.io/jobs/chief-marketing-officer-cmo-at-bifrost-foundation-c49f15/",
           "status_code": 200,
-          "elapsed_seconds": 0.59
+          "elapsed_seconds": 0.37
         },
         {
           "url": "https://blockace.io/jobs/marketing-bounty-manager-at-indra-crypto-capital-e35504/",
           "status_code": 200,
-          "elapsed_seconds": 0.51
+          "elapsed_seconds": 0.36
         },
         {
           "url": "https://blockace.io/jobs/senior-marketing-manager-at-seedifyfund-348093/",
           "status_code": 200,
-          "elapsed_seconds": 0.53
+          "elapsed_seconds": 0.38
         },
         {
           "url": "https://blockace.io/jobs/crypto-enthusiast-community-and-influencer-marketing-at-nft-contemporary-78ac00/",
           "status_code": 200,
-          "elapsed_seconds": 0.56
+          "elapsed_seconds": 0.34
         },
         {
           "url": "https://blockace.io/jobs/marketing-manager-at-platform-and-capital-eb289b/",
           "status_code": 200,
-          "elapsed_seconds": 0.49
+          "elapsed_seconds": 0.36
         },
         {
           "url": "https://blockace.io/jobs/token-marketing-lead-at-outlier-ventures-f5dbbc/",
           "status_code": 200,
-          "elapsed_seconds": 0.54
+          "elapsed_seconds": 0.38
         },
         {
           "url": "https://blockace.io/jobs/marketing-blockchain-analyst-04cd9b68/",
           "status_code": 200,
-          "elapsed_seconds": 0.49
+          "elapsed_seconds": 0.34
         }
       ]
     },
     {
       "source": "careers_discovery",
       "status": "returned",
-      "count": 26,
+      "count": 27,
       "failures": 0,
       "warning": "",
       "warnings": [
@@ -212,19 +212,19 @@
         {
           "url": "https://www.paradigm.xyz/careers",
           "status_code": 200,
-          "elapsed_seconds": 0.25
+          "elapsed_seconds": 0.17
         },
         {
           "url": "https://jobs.solana.com/jobs",
           "status_code": 200,
-          "elapsed_seconds": 0.59
+          "elapsed_seconds": 0.39
         }
       ]
     },
     {
       "source": "cryptocurrencyjobs",
       "status": "returned",
-      "count": 47,
+      "count": 46,
       "failures": 0,
       "warning": "",
       "warnings": [],
@@ -232,7 +232,7 @@
         {
           "url": "https://cryptocurrencyjobs.co/index.xml",
           "status_code": 200,
-          "elapsed_seconds": 0.19
+          "elapsed_seconds": 0.21
         }
       ]
     },
@@ -247,7 +247,7 @@
         {
           "url": "https://cryptojobslist.com/web3",
           "status_code": 200,
-          "elapsed_seconds": 0.73
+          "elapsed_seconds": 0.44
         }
       ]
     },
@@ -262,7 +262,7 @@
         {
           "url": "https://t.me/s/cryptojobsdaily",
           "status_code": 200,
-          "elapsed_seconds": 0.79
+          "elapsed_seconds": 0.91
         }
       ]
     },
@@ -277,7 +277,7 @@
         {
           "url": "https://cryptojobslist.com/marketing",
           "status_code": 200,
-          "elapsed_seconds": 0.39
+          "elapsed_seconds": 0.08
         }
       ]
     },
@@ -295,14 +295,14 @@
         {
           "url": "https://api.cryptojobslist.com/jobs.rss",
           "status_code": 200,
-          "elapsed_seconds": 0.15
+          "elapsed_seconds": 0.14
         }
       ]
     },
     {
       "source": "cryptojobslist_telegram",
       "status": "returned",
-      "count": 14,
+      "count": 16,
       "failures": 0,
       "warning": "",
       "warnings": [],
@@ -310,7 +310,7 @@
         {
           "url": "https://t.me/s/cryptojobslist",
           "status_code": 200,
-          "elapsed_seconds": 0.86
+          "elapsed_seconds": 1.0
         }
       ]
     },
@@ -325,7 +325,7 @@
         {
           "url": "https://cryptojobslist.com/web3",
           "status_code": 200,
-          "elapsed_seconds": 0.4
+          "elapsed_seconds": 0.33
         }
       ]
     },
@@ -340,37 +340,37 @@
         {
           "url": "https://job-boards.eu.greenhouse.io/defuselabs/jobs/4997160101",
           "status_code": 200,
-          "elapsed_seconds": 0.42
+          "elapsed_seconds": 0.37
         },
         {
           "url": "https://talent.yzilabs.com/jobs/c2ce0aad-fee1-49a3-9abc-b6ad32480795",
           "status_code": 200,
-          "elapsed_seconds": 0.53
+          "elapsed_seconds": 0.84
         },
         {
           "url": "https://intercepta.io/careers/marketing-marketing-lead-remote",
           "status_code": 200,
-          "elapsed_seconds": 0.78
+          "elapsed_seconds": 0.6
         },
         {
           "url": "https://www.thegroupthree.com/careers/",
           "status_code": 200,
-          "elapsed_seconds": 0.69
+          "elapsed_seconds": 0.11
         },
         {
           "url": "https://getblock.factorial.com/job_posting/full-stack-marketing-manager-marketing-pmm-327722",
           "status_code": 200,
-          "elapsed_seconds": 0.59
+          "elapsed_seconds": 0.4
         },
         {
           "url": "https://jobs.sogalventures.com/companies/tyb/jobs/95076705-lifecycle-marketing-lead",
           "status_code": 200,
-          "elapsed_seconds": 0.45
+          "elapsed_seconds": 2.25
         },
         {
           "url": "https://cosign.co/jobs/0jw5ou60xx",
           "status_code": 200,
-          "elapsed_seconds": 0.45
+          "elapsed_seconds": 0.52
         }
       ]
     },
@@ -385,17 +385,17 @@
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/alchemy",
           "status_code": 200,
-          "elapsed_seconds": 0.15
+          "elapsed_seconds": 0.05
         },
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/ava-labs",
           "status_code": 200,
-          "elapsed_seconds": 0.06
+          "elapsed_seconds": 0.04
         },
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/ledger",
           "status_code": 200,
-          "elapsed_seconds": 0.07
+          "elapsed_seconds": 0.05
         },
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/nansen",
@@ -405,32 +405,32 @@
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/trust-wallet",
           "status_code": 200,
-          "elapsed_seconds": 0.06
+          "elapsed_seconds": 0.04
         },
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/allium",
           "status_code": 200,
-          "elapsed_seconds": 0.07
+          "elapsed_seconds": 0.05
         },
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/keyrock",
           "status_code": 200,
-          "elapsed_seconds": 0.08
+          "elapsed_seconds": 0.05
         },
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/ether.fi",
           "status_code": 200,
-          "elapsed_seconds": 0.13
+          "elapsed_seconds": 0.45
         },
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/Lido.fi",
           "status_code": 200,
-          "elapsed_seconds": 0.13
+          "elapsed_seconds": 0.11
         },
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/Injective",
           "status_code": 200,
-          "elapsed_seconds": 0.29
+          "elapsed_seconds": 0.14
         },
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/morpho",
@@ -455,12 +455,12 @@
         {
           "url": "https://hiring.gains.trade/",
           "status_code": 200,
-          "elapsed_seconds": 0.51
+          "elapsed_seconds": 0.41
         },
         {
           "url": "https://hiring.gains.trade/roles/head-of-growth/",
           "status_code": 200,
-          "elapsed_seconds": 0.18
+          "elapsed_seconds": 0.33
         }
       ]
     },
@@ -475,14 +475,14 @@
         {
           "url": "https://hacken.io/careers/175289-growth-marketing-manager/",
           "status_code": 404,
-          "elapsed_seconds": 1.25
+          "elapsed_seconds": 1.38
         }
       ]
     },
     {
       "source": "greenhouse",
       "status": "partial",
-      "count": 729,
+      "count": 730,
       "failures": 1,
       "warning": "",
       "warnings": [],
@@ -490,22 +490,22 @@
         {
           "url": "https://boards-api.greenhouse.io/v1/boards/binance/jobs",
           "status_code": 200,
-          "elapsed_seconds": 0.18
+          "elapsed_seconds": 0.13
         },
         {
           "url": "https://boards-api.greenhouse.io/v1/boards/coinbase/jobs",
           "status_code": 200,
-          "elapsed_seconds": 0.15
+          "elapsed_seconds": 0.14
         },
         {
           "url": "https://boards-api.greenhouse.io/v1/boards/consensys/jobs",
           "status_code": 200,
-          "elapsed_seconds": 0.08
+          "elapsed_seconds": 0.09
         },
         {
           "url": "https://boards-api.greenhouse.io/v1/boards/ripple/jobs",
           "status_code": 200,
-          "elapsed_seconds": 0.09
+          "elapsed_seconds": 0.1
         },
         {
           "url": "https://boards-api.greenhouse.io/v1/boards/fireblocks/jobs",
@@ -515,12 +515,12 @@
         {
           "url": "https://boards-api.greenhouse.io/v1/boards/bitgo/jobs",
           "status_code": 200,
-          "elapsed_seconds": 0.08
+          "elapsed_seconds": 0.09
         },
         {
           "url": "https://boards-api.greenhouse.io/v1/boards/gemini/jobs",
           "status_code": 200,
-          "elapsed_seconds": 0.1
+          "elapsed_seconds": 0.07
         },
         {
           "url": "https://boards-api.greenhouse.io/v1/boards/messari/jobs",
@@ -530,7 +530,7 @@
         {
           "url": "https://boards-api.greenhouse.io/v1/boards/figment/jobs",
           "status_code": 200,
-          "elapsed_seconds": 0.07
+          "elapsed_seconds": 0.06
         },
         {
           "url": "https://boards-api.greenhouse.io/v1/boards/okx/jobs",
@@ -540,32 +540,32 @@
         {
           "url": "https://boards-api.greenhouse.io/v1/boards/openzeppelin/jobs",
           "status_code": 200,
-          "elapsed_seconds": 0.08
+          "elapsed_seconds": 0.07
         },
         {
           "url": "https://boards-api.greenhouse.io/v1/boards/jumpcrypto/jobs",
           "status_code": 200,
-          "elapsed_seconds": 0.1
+          "elapsed_seconds": 0.06
         },
         {
           "url": "https://boards-api.greenhouse.io/v1/boards/primexbt/jobs",
           "status_code": 200,
-          "elapsed_seconds": 0.19
+          "elapsed_seconds": 0.07
         }
       ]
     },
     {
       "source": "hylo_verified",
-      "status": "returned",
-      "count": 1,
-      "failures": 0,
+      "status": "unavailable",
+      "count": 0,
+      "failures": 1,
       "warning": "",
       "warnings": [],
       "requests": [
         {
           "url": "https://jobs.solana.com/companies/hylo-2/jobs/97132369-marketing-growth-lead",
-          "status_code": 200,
-          "elapsed_seconds": 0.49
+          "status_code": null,
+          "elapsed_seconds": 0
         }
       ]
     },
@@ -580,47 +580,47 @@
         {
           "url": "https://api.lever.co/v0/postings/binance",
           "status_code": 200,
-          "elapsed_seconds": 0.25
+          "elapsed_seconds": 0.02
         },
         {
           "url": "https://api.lever.co/v0/postings/1inch",
           "status_code": 200,
-          "elapsed_seconds": 0.19
+          "elapsed_seconds": 0.02
         },
         {
           "url": "https://api.lever.co/v0/postings/certik",
           "status_code": 200,
-          "elapsed_seconds": 0.36
+          "elapsed_seconds": 0.04
         },
         {
           "url": "https://api.lever.co/v0/postings/anchorage",
           "status_code": 200,
-          "elapsed_seconds": 0.71
+          "elapsed_seconds": 11.83
         },
         {
           "url": "https://api.lever.co/v0/postings/immutable",
           "status_code": 200,
-          "elapsed_seconds": 0.24
+          "elapsed_seconds": 9.47
         },
         {
           "url": "https://api.lever.co/v0/postings/animocabrands",
           "status_code": 200,
-          "elapsed_seconds": 0.27
+          "elapsed_seconds": 0.13
         },
         {
           "url": "https://api.lever.co/v0/postings/aurora-dev",
           "status_code": 200,
-          "elapsed_seconds": 0.19
+          "elapsed_seconds": 0.02
         },
         {
           "url": "https://api.lever.co/v0/postings/offchainlabs",
           "status_code": 200,
-          "elapsed_seconds": 0.49
+          "elapsed_seconds": 0.03
         },
         {
           "url": "https://api.lever.co/v0/postings/jito",
           "status_code": 200,
-          "elapsed_seconds": 0.23
+          "elapsed_seconds": 0.02
         }
       ]
     },
@@ -635,7 +635,7 @@
         {
           "url": "https://api.eu.lever.co/v0/postings/aavelabs",
           "status_code": 200,
-          "elapsed_seconds": 1.09
+          "elapsed_seconds": 1.05
         }
       ]
     },
@@ -655,14 +655,14 @@
         {
           "url": "https://www.bing.com/search",
           "status_code": 200,
-          "elapsed_seconds": 0.19
+          "elapsed_seconds": 0.17
         }
       ]
     },
     {
       "source": "registry_careers",
       "status": "returned",
-      "count": 165,
+      "count": 166,
       "failures": 0,
       "warning": "",
       "warnings": [
@@ -672,47 +672,47 @@
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/kraken.com",
           "status_code": 200,
-          "elapsed_seconds": 2.5
+          "elapsed_seconds": 0.08
         },
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/blockstream",
           "status_code": 200,
-          "elapsed_seconds": 0.08
+          "elapsed_seconds": 0.25
         },
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/phantom",
           "status_code": 200,
-          "elapsed_seconds": 0.07
+          "elapsed_seconds": 0.06
         },
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/risklabs",
           "status_code": 200,
-          "elapsed_seconds": 0.05
+          "elapsed_seconds": 0.03
         },
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/cointracker",
           "status_code": 200,
-          "elapsed_seconds": 0.05
+          "elapsed_seconds": 0.03
         },
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/rain",
           "status_code": 200,
-          "elapsed_seconds": 0.08
+          "elapsed_seconds": 0.06
         },
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/Blockworks",
           "status_code": 200,
-          "elapsed_seconds": 0.12
+          "elapsed_seconds": 0.11
         },
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/tenderly",
           "status_code": 200,
-          "elapsed_seconds": 0.12
+          "elapsed_seconds": 0.11
         },
         {
           "url": "https://api.ashbyhq.com/posting-api/job-board/plasma",
           "status_code": 200,
-          "elapsed_seconds": 0.05
+          "elapsed_seconds": 0.03
         }
       ]
     },
@@ -727,7 +727,7 @@
         {
           "url": "https://www.remote3.co/api/rss",
           "status_code": 200,
-          "elapsed_seconds": 0.71
+          "elapsed_seconds": 0.69
         }
       ]
     },
@@ -742,7 +742,7 @@
         {
           "url": "https://remoteok.com/remote-crypto+web3-jobs.json",
           "status_code": 200,
-          "elapsed_seconds": 0.55
+          "elapsed_seconds": 0.44
         }
       ]
     },
@@ -757,7 +757,7 @@
         {
           "url": "https://remotive.com/api/remote-jobs",
           "status_code": 200,
-          "elapsed_seconds": 0.15
+          "elapsed_seconds": 0.07
         }
       ]
     },
@@ -767,12 +767,14 @@
       "count": 0,
       "failures": 1,
       "warning": "",
-      "warnings": [],
+      "warnings": [
+        "application_cta_unverified"
+      ],
       "requests": [
         {
           "url": "https://www.linkedin.com/jobs/view/4479493250/",
-          "status_code": 429,
-          "elapsed_seconds": 0.14
+          "status_code": 200,
+          "elapsed_seconds": 1.07
         }
       ]
     },
@@ -789,7 +791,7 @@
         {
           "url": "https://crossmint.na.teamtailor.com/jobs.rss",
           "status_code": 200,
-          "elapsed_seconds": 0.45
+          "elapsed_seconds": 0.07
         }
       ]
     },
@@ -804,22 +806,22 @@
         {
           "url": "https://www.bing.com/search",
           "status_code": 200,
-          "elapsed_seconds": 0.16
+          "elapsed_seconds": 0.13
         },
         {
           "url": "https://www.bing.com/search",
           "status_code": 200,
-          "elapsed_seconds": 0.15
+          "elapsed_seconds": 0.13
+        },
+        {
+          "url": "https://www.bing.com/search",
+          "status_code": 200,
+          "elapsed_seconds": 0.2
         },
         {
           "url": "https://www.bing.com/search",
           "status_code": 200,
           "elapsed_seconds": 0.18
-        },
-        {
-          "url": "https://www.bing.com/search",
-          "status_code": 200,
-          "elapsed_seconds": 0.16
         }
       ]
     },
@@ -834,14 +836,14 @@
         {
           "url": "https://t.me/s/web3_marketing_jobs",
           "status_code": 200,
-          "elapsed_seconds": 0.98
+          "elapsed_seconds": 1.05
         }
       ]
     },
     {
       "source": "web3career",
       "status": "returned",
-      "count": 123,
+      "count": 124,
       "failures": 0,
       "warning": "",
       "warnings": [
@@ -851,47 +853,47 @@
         {
           "url": "https://web3.career/marketing-jobs",
           "status_code": 200,
-          "elapsed_seconds": 1.37
+          "elapsed_seconds": 0.63
         },
         {
           "url": "https://web3.career/marketing-jobs",
           "status_code": 200,
-          "elapsed_seconds": 0.75
+          "elapsed_seconds": 0.36
         },
         {
           "url": "https://web3.career/marketing-jobs",
+          "status_code": 200,
+          "elapsed_seconds": 0.36
+        },
+        {
+          "url": "https://web3.career/growth-jobs",
+          "status_code": 200,
+          "elapsed_seconds": 0.69
+        },
+        {
+          "url": "https://web3.career/growth-jobs",
           "status_code": 200,
           "elapsed_seconds": 0.33
         },
         {
           "url": "https://web3.career/growth-jobs",
           "status_code": 200,
-          "elapsed_seconds": 1.37
-        },
-        {
-          "url": "https://web3.career/growth-jobs",
-          "status_code": 200,
-          "elapsed_seconds": 0.56
-        },
-        {
-          "url": "https://web3.career/growth-jobs",
-          "status_code": 200,
-          "elapsed_seconds": 0.59
+          "elapsed_seconds": 0.39
         },
         {
           "url": "https://web3.career/product-marketing-jobs",
           "status_code": 200,
-          "elapsed_seconds": 0.48
+          "elapsed_seconds": 0.62
         },
         {
           "url": "https://web3.career/product-marketing-jobs",
           "status_code": 200,
-          "elapsed_seconds": 0.46
+          "elapsed_seconds": 0.5
         },
         {
           "url": "https://web3.career/product-marketing-jobs",
           "status_code": 200,
-          "elapsed_seconds": 0.49
+          "elapsed_seconds": 0.37
         }
       ]
     },
@@ -906,22 +908,22 @@
         {
           "url": "https://t.me/s/web3hiring",
           "status_code": 200,
-          "elapsed_seconds": 0.86
+          "elapsed_seconds": 0.95
         }
       ]
     },
     {
       "source": "web3marketingjobs_telegram",
       "status": "returned",
-      "count": 0,
+      "count": 17,
       "failures": 0,
-      "warning": "zero_results",
+      "warning": "",
       "warnings": [],
       "requests": [
         {
           "url": "https://t.me/s/web3marketingjobs",
           "status_code": 200,
-          "elapsed_seconds": 4.3
+          "elapsed_seconds": 0.97
         }
       ]
     },
@@ -938,38 +940,38 @@
         {
           "url": "https://apply.workable.com/api/v1/widget/accounts/walletconnect",
           "status_code": 200,
-          "elapsed_seconds": 0.26
+          "elapsed_seconds": 0.18
         }
       ]
     }
   ],
   "rejection_counts": {
-    "Technical, sales, support, or other non-target role": 745,
-    "Title is outside growth, GTM, and product marketing": 387,
-    "Location is restricted to a country, city, or region": 124,
-    "Product management role rather than growth marketing / GTM / PMM": 85,
-    "Junior or execution-support title does not fit the target seniority": 60,
-    "Posting is older than 30 days": 55,
-    "Community, partnerships / BD, or event-focused role is excluded": 29,
+    "Technical, sales, support, or other non-target role": 748,
+    "Title is outside growth, GTM, and product marketing": 394,
+    "Location is restricted to a country, city, or region": 125,
+    "Product management role rather than growth marketing / GTM / PMM": 83,
+    "Posting is older than 30 days": 62,
+    "Junior or execution-support title does not fit the target seniority": 59,
+    "Community, partnerships / BD, or event-focused role is excluded": 33,
     "Location requires office or hybrid attendance": 8,
+    "Dedicated Social Media Manager roles are excluded": 7,
     "Description targets early-career experience": 6,
-    "Dedicated Social Media Manager roles are excluded": 1,
     "Description is primarily community, events, or business development": 1,
-    "Description requires regular office attendance": 1
+    "Description requires regular office attendance": 1,
+    "Title specifies a geographically restricted remote role": 1
   },
   "review_reason_counts": {
-    "Employer home country is unknown; verified non-India employer evidence is required": 25,
-    "First-party employer / ATS evidence is missing; aggregator claims need verification": 23,
-    "Description does not establish ownership of growth, GTM, or product marketing": 19,
-    "Adjacent marketing specialty; growth / GTM / PMM ownership is not established": 15,
-    "Mid/senior individual-contributor or manager experience needs verification": 14,
-    "Posting date is missing or unparseable; recency needs verification": 13,
-    "Role-level remote work is unconfirmed; empty locations and distributed-company prose are insufficient": 12,
-    "Full role description is missing or too thin to verify requirements": 9,
+    "Employer home country is unknown; verified non-India employer evidence is required": 20,
+    "First-party employer / ATS evidence is missing; aggregator claims need verification": 18,
+    "Description does not establish ownership of growth, GTM, or product marketing": 14,
+    "Mid/senior individual-contributor or manager experience needs verification": 11,
+    "Adjacent marketing specialty; growth / GTM / PMM ownership is not established": 11,
+    "Posting date is missing or unparseable; recency needs verification": 9,
+    "Role-level remote work is unconfirmed; empty locations and distributed-company prose are insufficient": 8,
     "Regional title may describe a market or a hiring restriction; verify eligibility": 5,
-    "Head / director role needs evidence of early-stage, hands-on scope": 4,
-    "Location contains an unexplained qualifier; eligibility needs verification": 1,
-    "Executive-level scope needs review against a senior IC / player-coach target": 1
+    "Full role description is missing or too thin to verify requirements": 4,
+    "Head / director role needs evidence of early-stage, hands-on scope": 2,
+    "Location contains an unexplained qualifier; eligibility needs verification": 1
   },
   "search_followups": [
     {
