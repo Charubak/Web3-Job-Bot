@@ -1,12 +1,12 @@
 # Public job collection
 
-Generated: 2026-12-07T07:33:26.375262+00:00
+Generated: 2026-12-07T20:33:49.055744+00:00
 
 Public collection evidence, not a delivered digest. First collection does not mean a new job. Research unresolved evidence and use private delivery history to label new/reminders.
 
-Counts: {"qualified": 0, "raw": 1530, "rejected": 1511, "review": 19, "source_failures": 4, "unconfirmed_open": 16, "unknown_age": 10, "withheld_public_urls": 1, "zero_result_sources": 10}
+Counts: {"qualified": 0, "raw": 1542, "rejected": 1523, "review": 19, "source_failures": 3, "unconfirmed_open": 16, "unknown_age": 10, "withheld_public_urls": 1, "zero_result_sources": 10}
 
-Incomplete sources: direct_hacken, greenhouse, lever, reviewed_public_roles
+Incomplete sources: direct_hacken, greenhouse, reviewed_public_roles
 Successful requests with no listings (not proof of no jobs): cryptojobs, cryptojobsdaily_telegram, cryptojobslist, direct_gains, linkedin_hiring_posts, remotive, twitter_bing, workable
 Bounded sources: cryptojobslist_rss, web3career
 
@@ -110,7 +110,7 @@ Location:
 Reasons: Adjacent marketing specialty; growth / GTM / PMM ownership is not established; Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Regional title may describe a market or a hiring restriction; verify eligibility; Employer home country is unknown; verified non-India employer evidence is required; First-party employer / ATS evidence is missing; aggregator claims need verification; Role-level remote work is unconfirmed; empty locations and distributed-company prose are insufficient; Posting date is missing or unparseable; recency needs verification
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Verify India eligibility and distinguish market scope, working hours, benefits and applicant residence. Check role-level remote terms and all contradictory residence/office requirements. Find the earliest original posting date; label unknown age without inventing a date. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
-###  | True Anomaly Director, Integrated Marketing USD 180-255K/year · Remote · Long Beach, CA, Remote · Posted 5 days ago
+###  | True Anomaly Director, Integrated Marketing USD 180-255K/year · Remote · Long Beach, CA, Remote · Posted 6 days ago
 
 https://job-boards.greenhouse.io/trueanomalyinc/jobs/5289494007
 review | unconfirmed_open | unknown | previously_collected
@@ -118,7 +118,7 @@ Location:
 Reasons: Adjacent marketing specialty; growth / GTM / PMM ownership is not established; Description does not establish ownership of growth, GTM, or product marketing; Head / director role needs evidence of early-stage, hands-on scope; Employer home country is unknown; verified non-India employer evidence is required; First-party employer / ATS evidence is missing; aggregator claims need verification; Posting date is missing or unparseable; recency needs verification
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Check responsibility and seniority from the full role, not just the title. Find the earliest original posting date; label unknown age without inventing a date. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
-###  | True Anomaly Lead, Marketing & Communications Program Manager USD 150-205K/year · Long Beach, CA · Posted 13 days ago
+###  | True Anomaly Lead, Marketing & Communications Program Manager USD 150-205K/year · Long Beach, CA · Posted 14 days ago
 
 https://job-boards.greenhouse.io/trueanomalyinc/jobs/5302708007
 review | unconfirmed_open | unknown | previously_collected
@@ -162,27 +162,27 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 
 - blockace: returned, 63 listings, 0 failures, 8 requests; warnings: expired_blockace_listing_suppressed
 - careers_discovery: returned, 28 listings, 0 failures, 2 requests; warnings: index_leads_require_primary_verification
-- cryptocurrencyjobs: returned, 46 listings, 0 failures, 1 requests
+- cryptocurrencyjobs: returned, 47 listings, 0 failures, 1 requests
 - cryptojobs: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
 - cryptojobsdaily_telegram: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
 - cryptojobslist: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
 - cryptojobslist_rss: returned, 100 listings, 0 failures, 1 requests; warnings: bounded_public_rss_100, rss_original_posting_dates_unverified
-- cryptojobslist_telegram: returned, 12 listings, 0 failures, 1 requests
+- cryptojobslist_telegram: returned, 11 listings, 0 failures, 1 requests
 - cryptojobslist_web3: returned, 25 listings, 0 failures, 1 requests
 - curated_companies: returned, 4 listings, 0 failures, 7 requests
-- direct_ashby: returned, 91 listings, 0 failures, 12 requests
+- direct_ashby: returned, 90 listings, 0 failures, 12 requests
 - direct_gains: returned, 0 listings, 0 failures, 2 requests; warnings: zero_results
 - direct_hacken: unavailable, 0 listings, 1 failures, 1 requests
-- greenhouse: partial, 730 listings, 1 failures, 13 requests
+- greenhouse: partial, 727 listings, 1 failures, 13 requests
 - hylo_verified: returned, 1 listings, 0 failures, 1 requests
-- lever: partial, 58 listings, 1 failures, 9 requests
+- lever: returned, 73 listings, 0 failures, 9 requests
 - lever_aave: returned, 15 listings, 0 failures, 1 requests
 - linkedin_hiring_posts: returned, 0 listings, 0 failures, 2 requests; warnings: zero_results
-- registry_careers: returned, 166 listings, 0 failures, 9 requests; warnings: registry_unreviewed_associations_not_fetched
+- registry_careers: returned, 167 listings, 0 failures, 9 requests; warnings: registry_unreviewed_associations_not_fetched
 - remote3: returned, 8 listings, 0 failures, 1 requests
 - remoteok: returned, 2 listings, 0 failures, 1 requests
 - remotive: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
-- reviewed_public_roles: unavailable, 0 listings, 1 failures, 1 requests
+- reviewed_public_roles: unavailable, 0 listings, 1 failures, 1 requests; warnings: application_cta_unverified
 - teamtailor: returned, 5 listings, 0 failures, 1 requests; warnings: ats_original_posting_dates_unverified
 - twitter_bing: returned, 0 listings, 0 failures, 4 requests; warnings: zero_results
 - web3_marketing_jobs_telegram: returned, 17 listings, 0 failures, 1 requests
