@@ -1,10 +1,10 @@
 # Public job collection
 
-Generated: 2026-12-10T07:42:02.064448+00:00
+Generated: 2026-12-10T23:47:12.052737+00:00
 
 Public collection evidence, not a delivered digest. First collection does not mean a new job. Research unresolved evidence and use private delivery history to label new/reminders.
 
-Counts: {"qualified": 0, "raw": 1532, "rejected": 1512, "review": 20, "source_failures": 3, "unconfirmed_open": 16, "unknown_age": 10, "withheld_public_urls": 2, "zero_result_sources": 10}
+Counts: {"qualified": 0, "raw": 1529, "rejected": 1506, "review": 23, "source_failures": 3, "unconfirmed_open": 19, "unknown_age": 9, "withheld_public_urls": 2, "zero_result_sources": 10}
 
 Incomplete sources: direct_hacken, greenhouse, reviewed_public_roles
 Successful requests with no listings (not proof of no jobs): cryptojobs, cryptojobsdaily_telegram, cryptojobslist, direct_gains, linkedin_hiring_posts, remotive, twitter_bing, workable
@@ -29,6 +29,30 @@ review | verified_open | unknown | previously_collected
 Location: Remote - Global; Remote
 Reasons: Adjacent marketing specialty; growth / GTM / PMM ownership is not established; Employer home country is unknown; verified non-India employer evidence is required
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source.
+
+### Blockchain | Head of Permance Marketing
+
+https://web3.career/head-of-performance-marketing-blockchain/156793
+review | unconfirmed_open | within_30_days | first_collection
+Location: Remote
+Reasons: Adjacent marketing specialty; growth / GTM / PMM ownership is not established; Description does not establish ownership of growth, GTM, or product marketing; Head / director role needs evidence of early-stage, hands-on scope; Employer home country is unknown; verified non-India employer evidence is required; First-party employer / ATS evidence is missing; aggregator claims need verification
+Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Check responsibility and seniority from the full role, not just the title. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
+
+### Blockchain | Head of Permance Marketing
+
+https://web3.career/head-of-performance-marketing-blockchain/156792
+review | unconfirmed_open | within_30_days | first_collection
+Location: Remote
+Reasons: Adjacent marketing specialty; growth / GTM / PMM ownership is not established; Description does not establish ownership of growth, GTM, or product marketing; Head / director role needs evidence of early-stage, hands-on scope; Employer home country is unknown; verified non-India employer evidence is required; First-party employer / ATS evidence is missing; aggregator claims need verification
+Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Check responsibility and seniority from the full role, not just the title. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
+
+### Blockchain | Head of Permance Marketing
+
+https://web3.career/head-of-performance-marketing-blockchain/156791
+review | unconfirmed_open | within_30_days | first_collection
+Location: Remote
+Reasons: Adjacent marketing specialty; growth / GTM / PMM ownership is not established; Description does not establish ownership of growth, GTM, or product marketing; Head / director role needs evidence of early-stage, hands-on scope; Employer home country is unknown; verified non-India employer evidence is required; First-party employer / ATS evidence is missing; aggregator claims need verification
+Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Check responsibility and seniority from the full role, not just the title. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
 ### Blockchain | US Marketing Manager
 
@@ -86,15 +110,15 @@ Location: Remote
 Reasons: Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Employer home country is unknown; verified non-India employer evidence is required; Full role description is missing or too thin to verify requirements; First-party employer / ATS evidence is missing; aggregator claims need verification
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
-### Revolut | Product Marketing Manager (Crypto)
+### Mubite | Crypto KOL / Affiliate Partner / Content Creator
 
-https://cryptojobslist.com/jobs/product-marketing-manager-crypto-remote-poland-portugal-spain-uae-uk-at-revolut
-review | unconfirmed_open | unknown | previously_collected
-Location: 
-Reasons: Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Employer home country is unknown; verified non-India employer evidence is required; Full role description is missing or too thin to verify requirements; First-party employer / ATS evidence is missing; aggregator claims need verification; Role-level remote work is unconfirmed; empty locations and distributed-company prose are insufficient; Posting date is missing or unparseable; recency needs verification
-Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Verify India eligibility and distinguish market scope, working hours, benefits and applicant residence. Check role-level remote terms and all contradictory residence/office requirements. Find the earliest original posting date; label unknown age without inventing a date. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
+https://cjl.ist/vvohwf2og
+review | unconfirmed_open | within_30_days | previously_collected
+Location: Remote
+Reasons: Adjacent marketing specialty; growth / GTM / PMM ownership is not established; Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Employer home country is unknown; verified non-India employer evidence is required; First-party employer / ATS evidence is missing; aggregator claims need verification
+Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
-###  | Lightspark Growth Marketing Specialist USD 134-158K/year · Culver City , California, USA · Posted 2 days ago
+###  | Lightspark Growth Marketing Specialist USD 134-158K/year · Culver City, California, USA · Posted 2 days ago
 
 https://jobs.ashbyhq.com/lightspark/ca26e47d-3979-4415-9069-2a4a95213dbe
 review | unconfirmed_open | unknown | previously_collected
@@ -110,7 +134,7 @@ Location:
 Reasons: Adjacent marketing specialty; growth / GTM / PMM ownership is not established; Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Regional title may describe a market or a hiring restriction; verify eligibility; Employer home country is unknown; verified non-India employer evidence is required; First-party employer / ATS evidence is missing; aggregator claims need verification; Role-level remote work is unconfirmed; empty locations and distributed-company prose are insufficient; Posting date is missing or unparseable; recency needs verification
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Verify India eligibility and distinguish market scope, working hours, benefits and applicant residence. Check role-level remote terms and all contradictory residence/office requirements. Find the earliest original posting date; label unknown age without inventing a date. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
-###  | True Anomaly Director, Integrated Marketing USD 180-255K/year · Remote · Long Beach, CA, Remote · Posted 8 days ago
+###  | True Anomaly Director, Integrated Marketing USD 180-255K/year · Remote · Long Beach, CA, Remote · Posted 9 days ago
 
 https://job-boards.greenhouse.io/trueanomalyinc/jobs/5289494007
 review | unconfirmed_open | unknown | previously_collected
@@ -118,7 +142,7 @@ Location:
 Reasons: Adjacent marketing specialty; growth / GTM / PMM ownership is not established; Description does not establish ownership of growth, GTM, or product marketing; Head / director role needs evidence of early-stage, hands-on scope; Employer home country is unknown; verified non-India employer evidence is required; First-party employer / ATS evidence is missing; aggregator claims need verification; Posting date is missing or unparseable; recency needs verification
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Check responsibility and seniority from the full role, not just the title. Find the earliest original posting date; label unknown age without inventing a date. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
-###  | True Anomaly Lead, Marketing & Communications Program Manager USD 150-205K/year · Long Beach, CA · Posted 16 days ago
+###  | True Anomaly Lead, Marketing & Communications Program Manager USD 150-205K/year · Long Beach, CA · Posted 17 days ago
 
 https://job-boards.greenhouse.io/trueanomalyinc/jobs/5302708007
 review | unconfirmed_open | unknown | previously_collected
@@ -126,12 +150,12 @@ Location:
 Reasons: Adjacent marketing specialty; growth / GTM / PMM ownership is not established; Description does not establish ownership of growth, GTM, or product marketing; Employer home country is unknown; verified non-India employer evidence is required; First-party employer / ATS evidence is missing; aggregator claims need verification; Role-level remote work is unconfirmed; empty locations and distributed-company prose are insufficient; Posting date is missing or unparseable; recency needs verification
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Verify India eligibility and distinguish market scope, working hours, benefits and applicant residence. Check role-level remote terms and all contradictory residence/office requirements. Find the earliest original posting date; label unknown age without inventing a date. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
-###  | OpenSea Growth Marketer Remote · · Posted 17 days ago
+###  | OpenSea Growth Marketer USD 125-200K/year · Remote · NYC · Posted 17 days ago
 
 https://jobs.ashbyhq.com/OpenSea/3f57893b-b674-46e2-949e-286e97a84b69
 review | unconfirmed_open | unknown | previously_collected
 Location: 
-Reasons: Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Employer home country is unknown; verified non-India employer evidence is required; First-party employer / ATS evidence is missing; aggregator claims need verification; Posting date is missing or unparseable; recency needs verification
+Reasons: Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Regional title may describe a market or a hiring restriction; verify eligibility; Employer home country is unknown; verified non-India employer evidence is required; First-party employer / ATS evidence is missing; aggregator claims need verification; Posting date is missing or unparseable; recency needs verification
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Find the earliest original posting date; label unknown age without inventing a date. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
 ###  | Mavria Director of Marketing USD 175-275K/year · San Francisco, California, United States, The Woodlands, Texas, United States · Posted 1 month ago
@@ -150,7 +174,7 @@ Location:
 Reasons: Regional title may describe a market or a hiring restriction; verify eligibility; Employer home country is unknown; verified non-India employer evidence is required; First-party employer / ATS evidence is missing; aggregator claims need verification; Posting date is missing or unparseable; recency needs verification
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Find the earliest original posting date; label unknown age without inventing a date. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
-###  | Andromeda Member of the Business Staff - GTM Remote · San Francisco, California , United States · Posted 8 months ago
+###  | Andromeda Member of the Business Staff - GTM Remote · San Francisco, California, United States · Posted 8 months ago
 
 https://jobs.ashbyhq.com/andromeda/5dd86586-33cc-470a-8d0d-c7b1564c6e08
 review | unconfirmed_open | unknown | previously_collected
@@ -170,15 +194,15 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 - cryptojobslist_telegram: returned, 12 listings, 0 failures, 1 requests
 - cryptojobslist_web3: returned, 25 listings, 0 failures, 1 requests
 - curated_companies: returned, 4 listings, 0 failures, 7 requests
-- direct_ashby: returned, 91 listings, 0 failures, 12 requests
+- direct_ashby: returned, 90 listings, 0 failures, 12 requests
 - direct_gains: returned, 0 listings, 0 failures, 2 requests; warnings: zero_results
 - direct_hacken: unavailable, 0 listings, 1 failures, 1 requests
 - greenhouse: partial, 713 listings, 1 failures, 13 requests
 - hylo_verified: returned, 1 listings, 0 failures, 1 requests
-- lever: returned, 72 listings, 0 failures, 9 requests
+- lever: returned, 69 listings, 0 failures, 9 requests
 - lever_aave: returned, 15 listings, 0 failures, 1 requests
 - linkedin_hiring_posts: returned, 0 listings, 0 failures, 2 requests; warnings: zero_results
-- registry_careers: returned, 168 listings, 0 failures, 9 requests; warnings: registry_unreviewed_associations_not_fetched
+- registry_careers: returned, 167 listings, 0 failures, 9 requests; warnings: registry_unreviewed_associations_not_fetched
 - remote3: returned, 8 listings, 0 failures, 1 requests
 - remoteok: returned, 3 listings, 0 failures, 1 requests
 - remotive: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
@@ -186,7 +210,7 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 - teamtailor: returned, 5 listings, 0 failures, 1 requests; warnings: ats_original_posting_dates_unverified
 - twitter_bing: returned, 0 listings, 0 failures, 4 requests; warnings: zero_results
 - web3_marketing_jobs_telegram: returned, 17 listings, 0 failures, 1 requests
-- web3career: returned, 124 listings, 0 failures, 9 requests; warnings: bounded_pagination
+- web3career: returned, 126 listings, 0 failures, 9 requests; warnings: bounded_pagination
 - web3hiring_telegram: returned, 20 listings, 0 failures, 1 requests
 - web3marketingjobs_telegram: returned, 17 listings, 0 failures, 1 requests
 - workable: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results, ats_original_posting_dates_unverified
