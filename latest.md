@@ -1,10 +1,10 @@
 # Public job collection
 
-Generated: 2026-12-13T09:13:46.324033+00:00
+Generated: 2026-12-13T13:44:45.186590+00:00
 
 Public collection evidence, not a delivered digest. First collection does not mean a new job. Research unresolved evidence and use private delivery history to label new/reminders.
 
-Counts: {"qualified": 0, "raw": 1519, "rejected": 1498, "review": 21, "source_failures": 3, "unconfirmed_open": 18, "unknown_age": 8, "withheld_public_urls": 1, "zero_result_sources": 10}
+Counts: {"qualified": 0, "raw": 1520, "rejected": 1499, "review": 21, "source_failures": 3, "unconfirmed_open": 18, "unknown_age": 8, "withheld_public_urls": 1, "zero_result_sources": 10}
 
 Incomplete sources: direct_hacken, greenhouse, reviewed_public_roles
 Successful requests with no listings (not proof of no jobs): cryptojobs, cryptojobsdaily_telegram, cryptojobslist, direct_gains, linkedin_hiring_posts, remotive, twitter_bing, workable
@@ -189,7 +189,7 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 - direct_ashby: returned, 90 listings, 0 failures, 12 requests
 - direct_gains: returned, 0 listings, 0 failures, 2 requests; warnings: zero_results
 - direct_hacken: unavailable, 0 listings, 1 failures, 1 requests
-- greenhouse: partial, 708 listings, 1 failures, 13 requests
+- greenhouse: partial, 709 listings, 1 failures, 13 requests
 - hylo_verified: returned, 1 listings, 0 failures, 1 requests
 - lever: returned, 69 listings, 0 failures, 9 requests
 - lever_aave: returned, 15 listings, 0 failures, 1 requests
