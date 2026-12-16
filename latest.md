@@ -1,10 +1,10 @@
 # Public job collection
 
-Generated: 2026-12-16T02:50:30.728618+00:00
+Generated: 2026-12-16T12:28:28.224243+00:00
 
 Public collection evidence, not a delivered digest. First collection does not mean a new job. Research unresolved evidence and use private delivery history to label new/reminders.
 
-Counts: {"qualified": 0, "raw": 1500, "rejected": 1480, "review": 20, "source_failures": 3, "unconfirmed_open": 18, "unknown_age": 8, "withheld_public_urls": 0, "zero_result_sources": 10}
+Counts: {"qualified": 0, "raw": 1497, "rejected": 1478, "review": 19, "source_failures": 3, "unconfirmed_open": 17, "unknown_age": 8, "withheld_public_urls": 0, "zero_result_sources": 10}
 
 Incomplete sources: direct_hacken, greenhouse, reviewed_public_roles
 Successful requests with no listings (not proof of no jobs): cryptojobs, cryptojobsdaily_telegram, cryptojobslist, direct_gains, linkedin_hiring_posts, remotive, twitter_bing, workable
@@ -110,14 +110,6 @@ Location: Remote
 Reasons: Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Employer home country is unknown; verified non-India employer evidence is required; Full role description is missing or too thin to verify requirements; First-party employer / ATS evidence is missing; aggregator claims need verification
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
-### Mubite | Crypto KOL / Affiliate Partner / Content Creator
-
-https://cjl.ist/vvohwf2og
-review | unconfirmed_open | within_30_days | previously_collected
-Location: Remote
-Reasons: Adjacent marketing specialty; growth / GTM / PMM ownership is not established; Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Employer home country is unknown; verified non-India employer evidence is required; First-party employer / ATS evidence is missing; aggregator claims need verification
-Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
-
 ###  | Lightspark Growth Marketing Specialist USD 134-158K/year · Culver City, California, USA · Posted 8 days ago
 
 https://jobs.ashbyhq.com/lightspark/ca26e47d-3979-4415-9069-2a4a95213dbe
@@ -186,10 +178,10 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 - cryptojobslist_telegram: returned, 11 listings, 0 failures, 1 requests
 - cryptojobslist_web3: returned, 25 listings, 0 failures, 1 requests
 - curated_companies: returned, 4 listings, 0 failures, 7 requests
-- direct_ashby: returned, 85 listings, 0 failures, 12 requests
+- direct_ashby: returned, 86 listings, 0 failures, 12 requests
 - direct_gains: returned, 0 listings, 0 failures, 2 requests; warnings: zero_results
 - direct_hacken: unavailable, 0 listings, 1 failures, 1 requests
-- greenhouse: partial, 697 listings, 1 failures, 13 requests
+- greenhouse: partial, 693 listings, 1 failures, 13 requests
 - hylo_verified: returned, 1 listings, 0 failures, 1 requests
 - lever: returned, 72 listings, 0 failures, 9 requests
 - lever_aave: returned, 15 listings, 0 failures, 1 requests
