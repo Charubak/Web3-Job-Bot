@@ -1,12 +1,12 @@
 # Public job collection
 
-Generated: 2026-12-19T07:31:29.632051+00:00
+Generated: 2026-12-19T12:59:22.646701+00:00
 
 Public collection evidence, not a delivered digest. First collection does not mean a new job. Research unresolved evidence and use private delivery history to label new/reminders.
 
-Counts: {"qualified": 0, "raw": 1487, "rejected": 1468, "review": 19, "source_failures": 3, "unconfirmed_open": 17, "unknown_age": 8, "withheld_public_urls": 1, "zero_result_sources": 10}
+Counts: {"qualified": 0, "raw": 1486, "rejected": 1467, "review": 19, "source_failures": 4, "unconfirmed_open": 17, "unknown_age": 8, "withheld_public_urls": 1, "zero_result_sources": 10}
 
-Incomplete sources: direct_hacken, greenhouse, reviewed_public_roles
+Incomplete sources: curated_companies, direct_hacken, greenhouse, reviewed_public_roles
 Successful requests with no listings (not proof of no jobs): cryptojobs, cryptojobsdaily_telegram, cryptojobslist, direct_gains, linkedin_hiring_posts, remotive, twitter_bing, workable
 Bounded sources: cryptojobslist_rss, web3career
 
@@ -153,7 +153,7 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 ###  | Product Marketing Manager
 
 https://jobs.solana.com/companies/rain/jobs/103126182-product-marketing-manager
-review | unconfirmed_open | unknown | first_collection
+review | unconfirmed_open | unknown | previously_collected
 Location: 
 Reasons: Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Employer home country is unknown; verified non-India employer evidence is required; Full role description is missing or too thin to verify requirements; First-party employer / ATS evidence is missing; aggregator claims need verification; Role-level remote work is unconfirmed; empty locations and distributed-company prose are insufficient; Posting date is missing or unparseable; recency needs verification
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Verify India eligibility and distinguish market scope, working hours, benefits and applicant residence. Check role-level remote terms and all contradictory residence/office requirements. Find the earliest original posting date; label unknown age without inventing a date. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
@@ -169,7 +169,7 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 - cryptojobslist_rss: returned, 100 listings, 0 failures, 1 requests; warnings: bounded_public_rss_100, rss_original_posting_dates_unverified
 - cryptojobslist_telegram: returned, 12 listings, 0 failures, 1 requests
 - cryptojobslist_web3: returned, 25 listings, 0 failures, 1 requests
-- curated_companies: returned, 4 listings, 0 failures, 7 requests
+- curated_companies: partial, 4 listings, 1 failures, 7 requests
 - direct_ashby: returned, 85 listings, 0 failures, 12 requests
 - direct_gains: returned, 0 listings, 0 failures, 2 requests; warnings: zero_results
 - direct_hacken: unavailable, 0 listings, 1 failures, 1 requests
