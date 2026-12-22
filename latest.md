@@ -1,13 +1,13 @@
 # Public job collection
 
-Generated: 2026-12-22T09:02:24.047617+00:00
+Generated: 2026-12-22T14:50:20.699878+00:00
 
 Public collection evidence, not a delivered digest. First collection does not mean a new job. Research unresolved evidence and use private delivery history to label new/reminders.
 
-Counts: {"qualified": 0, "raw": 1478, "rejected": 1459, "review": 19, "source_failures": 3, "unconfirmed_open": 18, "unknown_age": 9, "withheld_public_urls": 0, "zero_result_sources": 9}
+Counts: {"qualified": 0, "raw": 1466, "rejected": 1446, "review": 20, "source_failures": 4, "unconfirmed_open": 19, "unknown_age": 9, "withheld_public_urls": 0, "zero_result_sources": 9}
 
-Incomplete sources: direct_hacken, greenhouse, reviewed_public_roles
-Successful requests with no listings (not proof of no jobs): cryptojobs, cryptojobslist, direct_gains, linkedin_hiring_posts, remotive, twitter_bing, workable
+Incomplete sources: direct_hacken, greenhouse, lever, reviewed_public_roles
+Successful requests with no listings (not proof of no jobs): cryptojobs, cryptojobsdaily_telegram, cryptojobslist, direct_gains, linkedin_hiring_posts, remotive, twitter_bing
 Bounded sources: cryptojobslist_rss, web3career
 
 Public application URL warning: none
@@ -110,6 +110,14 @@ Location:
 Reasons: Adjacent marketing specialty; growth / GTM / PMM ownership is not established; Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Employer home country is unknown; verified non-India employer evidence is required; Full role description is missing or too thin to verify requirements; First-party employer / ATS evidence is missing; aggregator claims need verification; Role-level remote work is unconfirmed; empty locations and distributed-company prose are insufficient; Posting date is missing or unparseable; recency needs verification
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Verify India eligibility and distinguish market scope, working hours, benefits and applicant residence. Check role-level remote terms and all contradictory residence/office requirements. Find the earliest original posting date; label unknown age without inventing a date. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
+### Marketing roles are turning into highly-paid GTM Engineer roles as AI agents take over. | If you are in any marketing role, read this:
+
+https://x.com/vedangvatsa/status/2135367951456891103
+review | unconfirmed_open | within_30_days | first_collection
+Location: 
+Reasons: Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Employer home country is unknown; verified non-India employer evidence is required; First-party employer / ATS evidence is missing; aggregator claims need verification; Role-level remote work is unconfirmed; empty locations and distributed-company prose are insufficient
+Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Verify India eligibility and distinguish market scope, working hours, benefits and applicant residence. Check role-level remote terms and all contradictory residence/office requirements. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
+
 ###  | Lightspark Growth Marketing Specialist USD 134-158K/year · Culver City, California, USA · Posted 14 days ago
 
 https://jobs.ashbyhq.com/lightspark/ca26e47d-3979-4415-9069-2a4a95213dbe
@@ -172,7 +180,7 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 - careers_discovery: returned, 27 listings, 0 failures, 2 requests; warnings: index_leads_require_primary_verification
 - cryptocurrencyjobs: returned, 41 listings, 0 failures, 1 requests
 - cryptojobs: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
-- cryptojobsdaily_telegram: returned, 1 listings, 0 failures, 1 requests
+- cryptojobsdaily_telegram: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
 - cryptojobslist: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
 - cryptojobslist_rss: returned, 100 listings, 0 failures, 1 requests; warnings: bounded_public_rss_100, rss_original_posting_dates_unverified
 - cryptojobslist_telegram: returned, 12 listings, 0 failures, 1 requests
@@ -181,23 +189,23 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 - direct_ashby: returned, 86 listings, 0 failures, 12 requests
 - direct_gains: returned, 0 listings, 0 failures, 2 requests; warnings: zero_results
 - direct_hacken: unavailable, 0 listings, 1 failures, 1 requests
-- greenhouse: partial, 680 listings, 1 failures, 13 requests
+- greenhouse: partial, 679 listings, 1 failures, 13 requests
 - hylo_verified: returned, 1 listings, 0 failures, 1 requests
-- lever: returned, 70 listings, 0 failures, 9 requests
+- lever: partial, 60 listings, 1 failures, 9 requests
 - lever_aave: returned, 15 listings, 0 failures, 1 requests
 - linkedin_hiring_posts: returned, 0 listings, 0 failures, 2 requests; warnings: zero_results
-- registry_careers: returned, 161 listings, 0 failures, 9 requests; warnings: registry_unreviewed_associations_not_fetched
+- registry_careers: returned, 160 listings, 0 failures, 9 requests; warnings: registry_unreviewed_associations_not_fetched
 - remote3: returned, 8 listings, 0 failures, 1 requests
 - remoteok: returned, 3 listings, 0 failures, 1 requests
 - remotive: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
-- reviewed_public_roles: unavailable, 0 listings, 1 failures, 1 requests; warnings: application_cta_unverified
+- reviewed_public_roles: unavailable, 0 listings, 1 failures, 1 requests
 - teamtailor: returned, 5 listings, 0 failures, 1 requests; warnings: ats_original_posting_dates_unverified
 - twitter_bing: returned, 0 listings, 0 failures, 4 requests; warnings: zero_results
 - web3_marketing_jobs_telegram: returned, 17 listings, 0 failures, 1 requests
 - web3career: returned, 125 listings, 0 failures, 9 requests; warnings: bounded_pagination
 - web3hiring_telegram: returned, 19 listings, 0 failures, 1 requests
 - web3marketingjobs_telegram: returned, 17 listings, 0 failures, 1 requests
-- workable: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results, ats_original_posting_dates_unverified
+- workable: returned, 1 listings, 0 failures, 1 requests; warnings: ats_original_posting_dates_unverified
 
 ## Required independent follow-ups
 
