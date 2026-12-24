@@ -254,7 +254,9 @@ def fetch_gains() -> list[boards.Job]:
             return []
         meta = eyebrow.get_text(" ", strip=True)
         form_role = _text(form.get("data-role"))
-        if not re.search(r"\bopen role\b", meta, re.I) or not re.search(r"\bhead of growth\b", form_role, re.I):
+        if (not re.search(r"\bopen role\b", meta, re.I)
+                or not (re.search(r"\bhead of growth\b", form_role, re.I)
+                        or re.fullmatch(r"growth\s+lead", form_role, re.I))):
             return []
         submit = form.select_one("button[type='submit']")
         if (submit is None or submit.has_attr("disabled") or submit.get("aria-disabled") == "true"
@@ -264,7 +266,12 @@ def fetch_gains() -> list[boards.Job]:
         for br in heading.find_all("br"):
             br.replace_with(" / ")
         title = heading.get_text(" ", strip=True).rstrip(".")
-        if not re.search(r"\bhead of growth\b", title, re.I):
+        # Gains renamed the visible role to Growth Lead while retaining the
+        # same role URL and legacy form identifier (checked 2026-12-24).
+        # The line break in the new heading is typographic, not a title separator.
+        if re.fullmatch(r"growth\s*(?:/\s*)?lead", title, re.I):
+            title = "Growth Lead"
+        elif not re.search(r"\bhead of growth\b", title, re.I):
             return []
         # Keep the entire visible role body, including any new requirements
         # section and application eligibility text. Navigation is not the role.
