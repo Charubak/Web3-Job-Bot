@@ -1,12 +1,12 @@
 # Public job collection
 
-Generated: 2026-12-24T09:10:03.303914+00:00
+Generated: 2026-12-24T14:41:02.413835+00:00
 
 Public collection evidence, not a delivered digest. First collection does not mean a new job. Research unresolved evidence and use private delivery history to label new/reminders.
 
-Counts: {"qualified": 0, "raw": 1471, "rejected": 1452, "review": 19, "source_failures": 3, "unconfirmed_open": 18, "unknown_age": 7, "withheld_public_urls": 1, "zero_result_sources": 8}
+Counts: {"qualified": 0, "raw": 1471, "rejected": 1453, "review": 18, "source_failures": 4, "unconfirmed_open": 17, "unknown_age": 7, "withheld_public_urls": 1, "zero_result_sources": 9}
 
-Incomplete sources: direct_hacken, greenhouse, reviewed_public_roles
+Incomplete sources: direct_hacken, greenhouse, reviewed_public_roles, workable
 Successful requests with no listings (not proof of no jobs): cryptojobs, cryptojobsdaily_telegram, cryptojobslist, linkedin_hiring_posts, remotive, twitter_bing
 Bounded sources: cryptojobslist_rss, web3career
 
@@ -86,14 +86,6 @@ Location: Remote
 Reasons: Adjacent marketing specialty; growth / GTM / PMM ownership is not established; Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Employer home country is unknown; verified non-India employer evidence is required; Full role description is missing or too thin to verify requirements; First-party employer / ATS evidence is missing; aggregator claims need verification
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
-### OpenSea | Growth Marketer
-
-https://web3.career/growth-marketer-opensea/156503
-review | unconfirmed_open | within_30_days | previously_collected
-Location: Remote
-Reasons: Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Employer home country is unknown; verified non-India employer evidence is required; Full role description is missing or too thin to verify requirements; First-party employer / ATS evidence is missing; aggregator claims need verification
-Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
-
 ### Moon | Growth Content Creator & Video Editor
 
 https://cjl.ist/f548339cf4d8
@@ -161,7 +153,7 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 ## Source health
 
 - blockace: returned, 63 listings, 0 failures, 8 requests; warnings: expired_blockace_listing_suppressed
-- careers_discovery: returned, 24 listings, 0 failures, 2 requests; warnings: index_leads_require_primary_verification
+- careers_discovery: returned, 25 listings, 0 failures, 2 requests; warnings: index_leads_require_primary_verification
 - cryptocurrencyjobs: returned, 40 listings, 0 failures, 1 requests
 - cryptojobs: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
 - cryptojobsdaily_telegram: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
@@ -173,7 +165,7 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 - direct_ashby: returned, 84 listings, 0 failures, 12 requests
 - direct_gains: returned, 1 listings, 0 failures, 2 requests
 - direct_hacken: unavailable, 0 listings, 1 failures, 1 requests
-- greenhouse: partial, 679 listings, 1 failures, 13 requests
+- greenhouse: partial, 680 listings, 1 failures, 13 requests
 - hylo_verified: returned, 1 listings, 0 failures, 1 requests
 - lever: returned, 68 listings, 0 failures, 9 requests
 - lever_aave: returned, 13 listings, 0 failures, 1 requests
@@ -183,13 +175,13 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 - remoteok: returned, 3 listings, 0 failures, 1 requests
 - remotive: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
 - reviewed_public_roles: unavailable, 0 listings, 1 failures, 1 requests; warnings: application_cta_unverified
-- teamtailor: returned, 5 listings, 0 failures, 1 requests; warnings: ats_original_posting_dates_unverified
+- teamtailor: returned, 4 listings, 0 failures, 1 requests; warnings: ats_original_posting_dates_unverified
 - twitter_bing: returned, 0 listings, 0 failures, 4 requests; warnings: zero_results
 - web3_marketing_jobs_telegram: returned, 17 listings, 0 failures, 1 requests
 - web3career: returned, 125 listings, 0 failures, 9 requests; warnings: bounded_pagination
 - web3hiring_telegram: returned, 19 listings, 0 failures, 1 requests
 - web3marketingjobs_telegram: returned, 17 listings, 0 failures, 1 requests
-- workable: returned, 1 listings, 0 failures, 1 requests; warnings: ats_original_posting_dates_unverified
+- workable: unavailable, 0 listings, 1 failures, 1 requests
 
 ## Required independent follow-ups
 
