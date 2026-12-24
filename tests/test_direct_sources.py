@@ -225,6 +225,23 @@ class GainsSourceTests(unittest.TestCase):
         self.assertNotIn("worldwide", posting.description.lower())
         self.assertEqual(classify_job(posting, now=NOW).status, "review")
 
+    def test_renamed_growth_lead_is_collected_with_same_role_identity(self):
+        index = GAINS_INDEX.replace("Chief Marketing Officer / Head of Growth", "Growth Lead")
+        page = GAINS_ROLE.replace("Chief Marketing Officer<br><span>Head of Growth.</span>",
+                                  "Growth<br><span>Lead.</span>")
+        for form_role in ("CMO / Head of Growth", "Growth Lead"):
+            with self.subTest(form_role=form_role):
+                posting = self.fetch(
+                    page.replace('data-role="CMO / Head of Growth"', f'data-role="{form_role}"'),
+                    index,
+                )[0]
+                self.assertEqual(posting.title, "Growth Lead")
+                self.assertEqual(posting.id, boards._make_id(direct.GAINS_JOB_URL))
+                self.assertEqual(posting.posted, "")
+                self.assertTrue(posting.current_open_verified)
+        self.assertEqual(self.fetch(page.replace("Growth<br><span>Lead.", "Sales<br><span>Lead."), index), [])
+        self.assertEqual(self.fetch(page.replace("Open role", "Closed role"), index), [])
+
     def test_only_two_bounded_gets_and_no_application_submission(self):
         with patch("boards._get", side_effect=[response(text=GAINS_INDEX, url=direct.GAINS_INDEX_URL),
                                                response(text=GAINS_ROLE)]) as get:
