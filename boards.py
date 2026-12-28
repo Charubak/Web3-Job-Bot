@@ -616,7 +616,89 @@ GREENHOUSE_COMPANIES = [
 ]
 
 
+# OKX's full board exceeded the shared 8 MiB response cap on 2026-12-28.
+# Greenhouse documents a lean list plus individual job detail endpoint:
+# https://developers.greenhouse.io/job-board.html#retrieve-a-job
+MAX_GREENHOUSE_DETAIL_REQUESTS = 50
+
+
+def _fetch_greenhouse_large_board(slug: str, company_name: str) -> list[Job]:
+    """Collect all eligible title families without raising shared response limits."""
+    from filters import _role_rejection
+    from source_health import record_failure, record_warning
+
+    endpoint = f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs"
+    jobs = []
+    try:
+        index = _get(endpoint, params={"content": "false"}, headers=HEADERS, timeout=12)
+        index.raise_for_status()
+        payload = index.json()
+        rows = payload.get("jobs")
+        if not isinstance(rows, list):
+            raise ValueError("Invalid Greenhouse jobs list")
+        total = (payload.get("meta") or {}).get("total")
+        if isinstance(total, int) and total != len(rows):
+            record_failure()
+            record_warning("greenhouse_index_count_mismatch")
+        record_warning("greenhouse_lean_title_prefilter")
+        targets = {}
+        for row in rows:
+            if not isinstance(row, dict) or not isinstance(row.get("title"), str):
+                record_failure()
+                continue
+            title = html.unescape(row["title"].strip())
+            if not title:
+                record_failure()
+                continue
+            if _role_rejection(title, "") is not None:
+                continue
+            posting_id = row.get("id")
+            if type(posting_id) is not int or posting_id <= 0 or not row.get("absolute_url"):
+                record_failure()
+                continue
+            targets.setdefault(posting_id, row)
+        if len(targets) > MAX_GREENHOUSE_DETAIL_REQUESTS:
+            record_warning("bounded_greenhouse_detail_cap")
+        for posting_id, row in list(targets.items())[:MAX_GREENHOUSE_DETAIL_REQUESTS]:
+            try:
+                response = _get(f"{endpoint}/{posting_id}", headers=HEADERS, timeout=12)
+                response.raise_for_status()
+                detail = response.json()
+                if (detail.get("id") != posting_id
+                        or detail.get("absolute_url") != row["absolute_url"]
+                        or not isinstance(detail.get("title"), str)):
+                    raise ValueError("Greenhouse detail identity mismatch")
+                description = _plain_text(detail.get("content", ""))
+                if not description:
+                    raise ValueError("Missing Greenhouse detail description")
+                location = "; ".join(dict.fromkeys(
+                    value for value in (row.get("location", {}).get("name", ""),
+                                        detail.get("location", {}).get("name", "")) if value))
+                jobs.append(Job(
+                    id=_make_id(row["absolute_url"]), title=html.unescape(detail["title"].strip()),
+                    company=company_name, location=location, url=row["absolute_url"],
+                    source=f"greenhouse/{slug}", posted=detail.get("first_published") or "",
+                    description=description, current_open_verified=True,
+                ))
+            except httpx.HTTPStatusError as exc:
+                record_failure()
+                print(f"[greenhouse/{slug}] detail {posting_id} HTTP {exc.response.status_code}")
+                if exc.response.status_code in (403, 429):
+                    record_warning("bounded_greenhouse_access_stop")
+                    break
+            except Exception as exc:
+                record_failure()
+                print(f"[greenhouse/{slug}] detail {posting_id} ERROR: {type(exc).__name__}")
+        print(f"[greenhouse/{slug}] {len(rows)} titles read; {len(jobs)}/{len(targets)} target details fetched")
+    except Exception as exc:
+        record_failure()
+        print(f"[greenhouse/{slug}] lean index ERROR: {type(exc).__name__}")
+    return jobs
+
+
 def _fetch_greenhouse_one(slug: str, company_name: str) -> list[Job]:
+    if slug == "okx":
+        return _fetch_greenhouse_large_board(slug, company_name)
     try:
         resp = _get(
             f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs",
