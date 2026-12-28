@@ -1,18 +1,26 @@
 # Public job collection
 
-Generated: 2026-12-28T08:52:52.685715+00:00
+Generated: 2026-12-28T09:08:00.476348+00:00
 
 Public collection evidence, not a delivered digest. First collection does not mean a new job. Research unresolved evidence and use private delivery history to label new/reminders.
 
-Counts: {"qualified": 0, "raw": 1474, "rejected": 1458, "review": 16, "source_failures": 3, "unconfirmed_open": 15, "unknown_age": 5, "withheld_public_urls": 1, "zero_result_sources": 8}
+Counts: {"qualified": 0, "raw": 1511, "rejected": 1494, "review": 17, "source_failures": 2, "unconfirmed_open": 15, "unknown_age": 5, "withheld_public_urls": 1, "zero_result_sources": 8}
 
-Incomplete sources: direct_hacken, greenhouse, reviewed_public_roles
+Incomplete sources: direct_hacken, reviewed_public_roles
 Successful requests with no listings (not proof of no jobs): cryptojobs, cryptojobsdaily_telegram, cryptojobslist, linkedin_hiring_posts, remotive, twitter_bing
 Bounded sources: cryptojobslist_rss, web3career
 
 Public application URL warning: 1 non-rejected listings were withheld because their public application URL could not be safely preserved. Verify the exact requisitions before proposing them.
 
 ## Candidates and unresolved evidence
+
+### OKX | Kazakh Language Manager - Localisation & Growth Marketing
+
+https://job-boards.greenhouse.io/okx/jobs/8242868003
+review | verified_open | within_30_days | first_collection
+Location: Kazakhstan (Remote)
+Reasons: Mid/senior individual-contributor or manager experience needs verification; Location contains an unexplained qualifier; eligibility needs verification; Employer home country is unknown; verified non-India employer evidence is required
+Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Verify India eligibility and distinguish market scope, working hours, benefits and applicant residence.
 
 ### Blockchain | Head of Permance Marketing
 
@@ -149,7 +157,7 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 - direct_ashby: returned, 84 listings, 0 failures, 12 requests
 - direct_gains: returned, 1 listings, 0 failures, 2 requests
 - direct_hacken: unavailable, 0 listings, 1 failures, 1 requests
-- greenhouse: partial, 681 listings, 1 failures, 13 requests
+- greenhouse: returned, 718 listings, 0 failures, 50 requests; warnings: greenhouse_lean_title_prefilter
 - hylo_verified: returned, 1 listings, 0 failures, 1 requests
 - lever: returned, 68 listings, 0 failures, 9 requests
 - lever_aave: returned, 13 listings, 0 failures, 1 requests
@@ -158,7 +166,7 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 - remote3: returned, 8 listings, 0 failures, 1 requests
 - remoteok: returned, 3 listings, 0 failures, 1 requests
 - remotive: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
-- reviewed_public_roles: unavailable, 0 listings, 1 failures, 1 requests
+- reviewed_public_roles: unavailable, 0 listings, 1 failures, 1 requests; warnings: application_cta_unverified
 - teamtailor: returned, 4 listings, 0 failures, 1 requests; warnings: ats_original_posting_dates_unverified
 - twitter_bing: returned, 0 listings, 0 failures, 4 requests; warnings: zero_results
 - web3_marketing_jobs_telegram: returned, 17 listings, 0 failures, 1 requests
