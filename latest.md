@@ -1,10 +1,10 @@
 # Public job collection
 
-Generated: 2026-12-28T09:08:00.476348+00:00
+Generated: 2026-12-28T17:31:44.974921+00:00
 
 Public collection evidence, not a delivered digest. First collection does not mean a new job. Research unresolved evidence and use private delivery history to label new/reminders.
 
-Counts: {"qualified": 0, "raw": 1511, "rejected": 1494, "review": 17, "source_failures": 2, "unconfirmed_open": 15, "unknown_age": 5, "withheld_public_urls": 1, "zero_result_sources": 8}
+Counts: {"qualified": 0, "raw": 1512, "rejected": 1495, "review": 17, "source_failures": 2, "unconfirmed_open": 15, "unknown_age": 5, "withheld_public_urls": 1, "zero_result_sources": 8}
 
 Incomplete sources: direct_hacken, reviewed_public_roles
 Successful requests with no listings (not proof of no jobs): cryptojobs, cryptojobsdaily_telegram, cryptojobslist, linkedin_hiring_posts, remotive, twitter_bing
@@ -17,7 +17,7 @@ Public application URL warning: 1 non-rejected listings were withheld because th
 ### OKX | Kazakh Language Manager - Localisation & Growth Marketing
 
 https://job-boards.greenhouse.io/okx/jobs/8242868003
-review | verified_open | within_30_days | first_collection
+review | verified_open | within_30_days | previously_collected
 Location: Kazakhstan (Remote)
 Reasons: Mid/senior individual-contributor or manager experience needs verification; Location contains an unexplained qualifier; eligibility needs verification; Employer home country is unknown; verified non-India employer evidence is required
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Verify India eligibility and distinguish market scope, working hours, benefits and applicant residence.
@@ -151,13 +151,13 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 - cryptojobsdaily_telegram: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
 - cryptojobslist: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
 - cryptojobslist_rss: returned, 100 listings, 0 failures, 1 requests; warnings: bounded_public_rss_100, rss_original_posting_dates_unverified
-- cryptojobslist_telegram: returned, 11 listings, 0 failures, 1 requests
+- cryptojobslist_telegram: returned, 10 listings, 0 failures, 1 requests
 - cryptojobslist_web3: returned, 25 listings, 0 failures, 1 requests
 - curated_companies: returned, 4 listings, 0 failures, 7 requests
 - direct_ashby: returned, 84 listings, 0 failures, 12 requests
 - direct_gains: returned, 1 listings, 0 failures, 2 requests
 - direct_hacken: unavailable, 0 listings, 1 failures, 1 requests
-- greenhouse: returned, 718 listings, 0 failures, 50 requests; warnings: greenhouse_lean_title_prefilter
+- greenhouse: returned, 720 listings, 0 failures, 50 requests; warnings: greenhouse_lean_title_prefilter
 - hylo_verified: returned, 1 listings, 0 failures, 1 requests
 - lever: returned, 68 listings, 0 failures, 9 requests
 - lever_aave: returned, 13 listings, 0 failures, 1 requests
