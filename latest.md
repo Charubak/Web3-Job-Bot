@@ -1,10 +1,10 @@
 # Public job collection
 
-Generated: 2026-12-29T15:38:58.872312+00:00
+Generated: 2026-12-30T08:36:10.174787+00:00
 
 Public collection evidence, not a delivered digest. First collection does not mean a new job. Research unresolved evidence and use private delivery history to label new/reminders.
 
-Counts: {"qualified": 0, "raw": 1516, "rejected": 1499, "review": 17, "source_failures": 2, "unconfirmed_open": 15, "unknown_age": 5, "withheld_public_urls": 1, "zero_result_sources": 8}
+Counts: {"qualified": 0, "raw": 1514, "rejected": 1497, "review": 17, "source_failures": 2, "unconfirmed_open": 15, "unknown_age": 5, "withheld_public_urls": 1, "zero_result_sources": 8}
 
 Incomplete sources: direct_hacken, reviewed_public_roles
 Successful requests with no listings (not proof of no jobs): cryptojobs, cryptojobsdaily_telegram, cryptojobslist, linkedin_hiring_posts, remotive, twitter_bing
@@ -94,12 +94,12 @@ Location: Remote
 Reasons: Adjacent marketing specialty; growth / GTM / PMM ownership is not established; Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Employer home country is unknown; verified non-India employer evidence is required; Full role description is missing or too thin to verify requirements; First-party employer / ATS evidence is missing; aggregator claims need verification
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
-### Moon | Growth Content Creator & Video Editor
+### Blockstream | Marketing Content Manager
 
-https://cjl.ist/f548339cf4d8
-review | unconfirmed_open | within_30_days | previously_collected
-Location: Remote
-Reasons: Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Employer home country is unknown; verified non-India employer evidence is required; First-party employer / ATS evidence is missing; aggregator claims need verification
+https://remote3.co/remote-jobs/marketing-content-manager-blockstream-2
+review | unconfirmed_open | within_30_days | first_collection
+Location: Worldwide
+Reasons: Adjacent marketing specialty; growth / GTM / PMM ownership is not established; Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Employer home country is unknown; verified non-India employer evidence is required; Full role description is missing or too thin to verify requirements; First-party employer / ATS evidence is missing; aggregator claims need verification
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
 ### Moon | Growth Content Creator & Video Editor
@@ -118,7 +118,7 @@ Location:
 Reasons: Adjacent marketing specialty; growth / GTM / PMM ownership is not established; Description does not establish ownership of growth, GTM, or product marketing; Employer home country is unknown; verified non-India employer evidence is required; Full role description is missing or too thin to verify requirements; First-party employer / ATS evidence is missing; aggregator claims need verification; Role-level remote work is unconfirmed; empty locations and distributed-company prose are insufficient; Posting date is missing or unparseable; recency needs verification
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Verify India eligibility and distinguish market scope, working hours, benefits and applicant residence. Check role-level remote terms and all contradictory residence/office requirements. Find the earliest original posting date; label unknown age without inventing a date. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
-###  | Lightspark Growth Marketing Specialist USD 134-158K/year · Culver City, California, USA · Posted 21 days ago
+###  | Lightspark Growth Marketing Specialist USD 134-158K/year · Culver City, California, USA · Posted 22 days ago
 
 https://jobs.ashbyhq.com/lightspark/ca26e47d-3979-4415-9069-2a4a95213dbe
 review | unconfirmed_open | unknown | previously_collected
@@ -126,7 +126,7 @@ Location:
 Reasons: Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Regional title may describe a market or a hiring restriction; verify eligibility; Employer home country is unknown; verified non-India employer evidence is required; First-party employer / ATS evidence is missing; aggregator claims need verification; Role-level remote work is unconfirmed; empty locations and distributed-company prose are insufficient; Posting date is missing or unparseable; recency needs verification
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Verify India eligibility and distinguish market scope, working hours, benefits and applicant residence. Check role-level remote terms and all contradictory residence/office requirements. Find the earliest original posting date; label unknown age without inventing a date. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
-###  | TaxBit Global Customer Marketing Manager, New York USD 115-150K/year · New York, New York · Posted 27 days ago
+###  | TaxBit Global Customer Marketing Manager, New York USD 115-150K/year · New York, New York · Posted 28 days ago
 
 https://job-boards.greenhouse.io/taxbit/jobs/6277074004
 review | unconfirmed_open | unknown | previously_collected
@@ -157,12 +157,12 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 - direct_ashby: returned, 83 listings, 0 failures, 12 requests
 - direct_gains: returned, 1 listings, 0 failures, 2 requests
 - direct_hacken: unavailable, 0 listings, 1 failures, 1 requests
-- greenhouse: returned, 725 listings, 0 failures, 50 requests; warnings: greenhouse_lean_title_prefilter
+- greenhouse: returned, 724 listings, 0 failures, 50 requests; warnings: greenhouse_lean_title_prefilter
 - hylo_verified: returned, 1 listings, 0 failures, 1 requests
 - lever: returned, 68 listings, 0 failures, 9 requests
 - lever_aave: returned, 13 listings, 0 failures, 1 requests
 - linkedin_hiring_posts: returned, 0 listings, 0 failures, 2 requests; warnings: zero_results
-- registry_careers: returned, 165 listings, 0 failures, 9 requests; warnings: registry_unreviewed_associations_not_fetched
+- registry_careers: returned, 164 listings, 0 failures, 9 requests; warnings: registry_unreviewed_associations_not_fetched
 - remote3: returned, 8 listings, 0 failures, 1 requests
 - remoteok: returned, 3 listings, 0 failures, 1 requests
 - remotive: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
