@@ -1,10 +1,10 @@
 # Public job collection
 
-Generated: 2027-01-01T09:12:38.902567+00:00
+Generated: 2027-01-01T15:38:46.561890+00:00
 
 Public collection evidence, not a delivered digest. First collection does not mean a new job. Research unresolved evidence and use private delivery history to label new/reminders.
 
-Counts: {"qualified": 0, "raw": 1377, "rejected": 1371, "review": 6, "source_failures": 3, "unconfirmed_open": 5, "unknown_age": 5, "withheld_public_urls": 0, "zero_result_sources": 9}
+Counts: {"qualified": 0, "raw": 1375, "rejected": 1370, "review": 5, "source_failures": 3, "unconfirmed_open": 4, "unknown_age": 4, "withheld_public_urls": 0, "zero_result_sources": 9}
 
 Incomplete sources: curated_companies, direct_hacken, reviewed_public_roles
 Successful requests with no listings (not proof of no jobs): cryptojobs, cryptojobsdaily_telegram, cryptojobslist, linkedin_hiring_posts, remotive, twitter_bing, web3career
@@ -21,14 +21,6 @@ review | verified_open | within_30_days | previously_collected
 Location: Kazakhstan (Remote)
 Reasons: Mid/senior individual-contributor or manager experience needs verification; Location contains an unexplained qualifier; eligibility needs verification; Employer home country is unknown; verified non-India employer evidence is required
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Verify India eligibility and distinguish market scope, working hours, benefits and applicant residence.
-
-### Moon | Growth Content Creator & Video Editor
-
-https://cryptojobslist.com/jobs/growth-content-creator-video-editor-remote-at-moon
-review | unconfirmed_open | unknown | previously_collected
-Location: 
-Reasons: Mid/senior individual-contributor or manager experience needs verification; Employer home country is unknown; verified non-India employer evidence is required; First-party employer / ATS evidence is missing; aggregator claims need verification; Role-level remote work is unconfirmed; empty locations and distributed-company prose are insufficient; Posting date is missing or unparseable; recency needs verification
-Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Verify India eligibility and distinguish market scope, working hours, benefits and applicant residence. Check role-level remote terms and all contradictory residence/office requirements. Find the earliest original posting date; label unknown age without inventing a date. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
 ### Paxos | Social Media and Content Lead
 
@@ -71,13 +63,13 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 - cryptojobsdaily_telegram: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
 - cryptojobslist: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
 - cryptojobslist_rss: returned, 100 listings, 0 failures, 1 requests; warnings: bounded_public_rss_100, rss_original_posting_dates_unverified
-- cryptojobslist_telegram: returned, 10 listings, 0 failures, 1 requests
+- cryptojobslist_telegram: returned, 9 listings, 0 failures, 1 requests
 - cryptojobslist_web3: returned, 25 listings, 0 failures, 1 requests
 - curated_companies: partial, 3 listings, 1 failures, 7 requests
 - direct_ashby: returned, 83 listings, 0 failures, 12 requests
 - direct_gains: returned, 1 listings, 0 failures, 2 requests
 - direct_hacken: unavailable, 0 listings, 1 failures, 1 requests
-- greenhouse: returned, 722 listings, 0 failures, 50 requests; warnings: greenhouse_lean_title_prefilter
+- greenhouse: returned, 721 listings, 0 failures, 50 requests; warnings: greenhouse_lean_title_prefilter
 - hylo_verified: returned, 1 listings, 0 failures, 1 requests
 - lever: returned, 68 listings, 0 failures, 9 requests
 - lever_aave: returned, 13 listings, 0 failures, 1 requests
@@ -86,7 +78,7 @@ Research: Verify employer identity and explicit non-India headquarters/base from
 - remote3: returned, 8 listings, 0 failures, 1 requests
 - remoteok: returned, 3 listings, 0 failures, 1 requests
 - remotive: returned, 0 listings, 0 failures, 1 requests; warnings: zero_results
-- reviewed_public_roles: unavailable, 0 listings, 1 failures, 1 requests; warnings: application_cta_unverified
+- reviewed_public_roles: unavailable, 0 listings, 1 failures, 1 requests
 - teamtailor: returned, 3 listings, 0 failures, 1 requests; warnings: ats_original_posting_dates_unverified
 - twitter_bing: returned, 0 listings, 0 failures, 4 requests; warnings: zero_results
 - web3_marketing_jobs_telegram: returned, 17 listings, 0 failures, 1 requests
