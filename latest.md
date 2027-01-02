@@ -1,10 +1,10 @@
 # Public job collection
 
-Generated: 2027-01-02T08:16:00.972168+00:00
+Generated: 2027-01-02T14:17:15.802599+00:00
 
 Public collection evidence, not a delivered digest. First collection does not mean a new job. Research unresolved evidence and use private delivery history to label new/reminders.
 
-Counts: {"qualified": 0, "raw": 1376, "rejected": 1373, "review": 3, "source_failures": 3, "unconfirmed_open": 2, "unknown_age": 2, "withheld_public_urls": 0, "zero_result_sources": 9}
+Counts: {"qualified": 0, "raw": 1376, "rejected": 1372, "review": 4, "source_failures": 3, "unconfirmed_open": 3, "unknown_age": 2, "withheld_public_urls": 0, "zero_result_sources": 9}
 
 Incomplete sources: curated_companies, direct_hacken, reviewed_public_roles
 Successful requests with no listings (not proof of no jobs): cryptojobs, cryptojobsdaily_telegram, cryptojobslist, linkedin_hiring_posts, remotive, twitter_bing, web3career
@@ -21,6 +21,14 @@ review | verified_open | within_30_days | previously_collected
 Location: Kazakhstan (Remote)
 Reasons: Mid/senior individual-contributor or manager experience needs verification; Location contains an unexplained qualifier; eligibility needs verification; Employer home country is unknown; verified non-India employer evidence is required
 Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Verify India eligibility and distinguish market scope, working hours, benefits and applicant residence.
+
+### Starknet Foundation | Marketing (Future Opportunities)
+
+https://remote3.co/remote-jobs/marketing-future-opportunities-starknet-foundation-9
+review | unconfirmed_open | within_30_days | first_collection
+Location: Worldwide
+Reasons: Adjacent marketing specialty; growth / GTM / PMM ownership is not established; Mid/senior individual-contributor or manager experience needs verification; Description does not establish ownership of growth, GTM, or product marketing; Employer home country is unknown; verified non-India employer evidence is required; Full role description is missing or too thin to verify requirements; First-party employer / ATS evidence is missing; aggregator claims need verification
+Research: Verify employer identity and explicit non-India headquarters/base from an authoritative source. Follow the listing to the official employer or ATS, and join evidence only for this exact requisition. Read the full current role description; distinguish broad ownership from dedicated community/BD/events/social duties. Verify that this exact opening is still active; recent unconfirmed-open evidence must retain that label.
 
 ###  | Lightspark Growth Marketing Specialist USD 134-158K/year · Culver City, California, USA · Posted 25 days ago
 
